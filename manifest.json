@@ -1,16 +1,20 @@
-[
-  {
-    "id": "animekai",
-    "name": "AnimeKai",
-    "description": "AnimeKai TV episodes via AnimeKai servers",
-    "version": "1.0.0",
-    "author": "Nuvio Team",
-    "supportedTypes": ["movie", "tv"],
-    "filename": "providers/animekai.js",
-    "enabled": true,
-    "limited": true,
-    "formats": ["mp4", "m3u8"],
-    "logo": "https://i.postimg.cc/MKJd7fy7/animekai.png",
-    "contentLanguage": ["en"]
-  }
-]
+{
+  "name": "AnimeKai Only",
+  "version": "1.0.0",
+  "providers": [
+    {
+      "id": "animekai",
+      "name": "AnimeKai",
+      "description": "AnimeKai TV episodes via AnimeKai servers",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/animekai.js",
+      "enabled": true,
+      "limited": true,
+      "formats": ["mp4", "m3u8"],
+      "logo": "https://i.postimg.cc/MKJd7fy7/animekai.png",
+      "contentLanguage": ["en"]
+    }
+  ]
+}
